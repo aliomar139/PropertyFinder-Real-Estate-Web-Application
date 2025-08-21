@@ -1,0 +1,217 @@
+:root {
+    --primary-color: #002366;
+    --secondary-color: #FFFFFF; 
+    --accent-color: #FFD700; 
+    --text-color: #333333; 
+    --background-color: #F0F0F0;
+    --title-background-color: #E6F0F8; 
+}
+  
+body {
+
+    background-size: cover; /* Ensures the image covers the whole screen */
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../pictures/apartment.jpeg");
+    position: fixed; /* Your background image */
+    background-size: cover; /* Ensure the image covers the entire page */
+    background-position: center; /* Center the background image */
+    filter: blur(5px); /* Apply blur to the background */
+    z-index: -1; /* Put the blurred background behind the content */
+}
+
+
+  
+.navbar {
+    background-color: var(--primary-color); 
+    margin-bottom: 20px;/* Navy Blue background */
+    padding: 10px 20px;
+    position: fixed;
+    width: 100%;
+    height: 10%;
+    top: 0;
+    left: 0;
+    z-index: 1000; /* Keep navbar on top */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Add a small shadow for depth */
+}
+
+.navbar-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 10px 15px;
+    transition: background-color 0.3s ease;
+}
+.nav-button.active {
+    background-color: var(--accent-color); /* Gold color for active button */
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.nav-button.active a {
+    color: #002366 !important;
+}
+
+.nav-button:hover {
+    background-color: var(--accent-color); /* Gold hover effect */
+    border-radius: 5px;
+}
+
+.profile-container {
+    margin :auto;
+    margin-top:6% ;
+    background-color:  rgba(255, 255, 255, 0.9);
+    padding: 2 rem;
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    text-align: center;
+    z-index: 1;
+  
+}
+
+.profile-pic {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-top: 1rem;
+    border: 2px solid #ccc;
+}
+
+.profile-info strong {
+    flex: 1; /* Allows the label to take equal width */
+    text-align: left;
+}
+.profile-info {
+    text-align: left;
+    margin-top: 20px;
+    padding: 20px;
+}
+
+.profile-pic-container {
+    position: relative;
+    width: 150px;
+    height: 150px;
+}
+.profile-info p {
+    display: flex;
+    align-items: center; /* Ensures vertical alignment */
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #ddd;
+}
+.profile-info input {
+    flex: 2;
+    padding: 0.5rem;
+    border: none;
+    border-bottom: 2px solid transparent;
+    background: transparent;
+    font-size: 1rem;
+    text-align: left;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.profile-info input:focus {
+    border-bottom: 2px solid var(--accent-color);
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.row p {
+    flex: 1; 
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #ddd;
+    padding: 8px 0;
+}
+input {
+    padding: 0.75rem;
+
+    border-radius: 10px;
+    font-size: 1rem;
+    background-color: transparent;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+  input:focus{
+    outline: none;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 10px var(--accent-color);
+  }
+  button {
+    
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 0.75rem;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  button:hover {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    transform: scale(1.05);
+  }
+  .custom-file-upload {
+    
+    width: 100px;
+    height: 100px;
+    background: #f0f0f0;
+    border: 1px dashed #ccc;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 14px;
+    text-align: center;
+    position: relative;
+  }
+  .custom-file-upload input {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+  }
+  #file-input {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0; /* Invisible input */
+      cursor: pointer; /* Pointer cursor to indicate click */
+  }
